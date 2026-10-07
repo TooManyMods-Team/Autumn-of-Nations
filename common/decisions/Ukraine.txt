@@ -4128,8 +4128,6 @@ UKR_verkhovna_rada = {
 				log = "[GetDateText]: [ROOT.GetName]: DEBUG: Decision UKR_dissolve_rada"
 			}
 			set_country_flag = UKR_dissolved_verkhovna
-			set_variable = { UKR_verkhovna_control_selected = 0 }
-			UKR_update_verkhovna_dirty_variable = yes
 			add_ideas = UKR_dissolved_parliament
 		}
 
@@ -4149,8 +4147,6 @@ UKR_verkhovna_rada = {
 				log = "[GetDateText]: [ROOT.GetName]: DEBUG: Decision UKR_restore_rada"
 			}
 			clr_country_flag = UKR_dissolved_verkhovna
-			set_variable = { UKR_verkhovna_control_selected = 1 }
-			UKR_update_verkhovna_dirty_variable = yes
 			remove_ideas = UKR_dissolved_parliament
 		}
 

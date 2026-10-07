@@ -801,17 +801,6 @@ capital = 885
 	set_variable = { gdp_per_capita = 11.529 }
 	set_variable = { mio_catalog_tokens = 2 }
 
-	# Amazon Rainforest Conservation
-	set_variable = { var = BRA_acres_target value = 1000 }
-	set_variable = { var = BRA_acres_current value = 900 }
-	set_variable = { var = BRA_acres_conserved value = 250 }
-	set_variable = { var = BRA_acres_wild value = 650 }
-	set_variable = { var = BRA_acre_rate_gain value = 85 }
-	set_variable = { var = BRA_acre_rate_loss value = 65 }
-	set_variable = { var = BRA_net_acreage value = 20 }
-	set_variable = { var = BRA_acres_conserved_change value = 5 }
-	BRA_calculate_amazon_system = yes
-
 	# Brazil Unique Variables
 	set_variable = { var = BRA_brazilian_party_alignment value = 50 }
 

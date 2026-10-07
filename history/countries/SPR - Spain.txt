@@ -1010,13 +1010,6 @@ capital = 91
 	set_variable = { overall_productivity = 1019 }
 	set_variable = { var_reactor_material_stockpile = 7500 }
 
-	# Spanish System
-	add_to_array = { SPR_culture_opinion = 60 } # Catalonia = 0
-	add_to_array = { SPR_culture_opinion = 35 } # Basque = 1
-	add_to_array = { SPR_culture_opinion = 45 } # Galician = 2
-	add_to_array = { SPR_culture_opinion = 70 } # Andaluces = 3
-	add_to_array = { SPR_culture_opinion = 65 } # Canaries = 4
-	SPR_init_state_dynamic_modifiers = yes
 	add_to_tech_sharing_group = volkswagen_group_Tech_Share
 
 	# Internal Factions

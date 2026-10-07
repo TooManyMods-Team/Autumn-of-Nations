@@ -330,47 +330,6 @@ country_event = {
 	}
 }
 
-# Time's Up
-country_event = {
-	id = greece.17
-	title = greece.17.t
-	desc = greece.17.d
-	picture = GFX_terrorist_attack
-	is_triggered_only = yes
-	fire_only_once = yes
-
-	trigger = {
-		original_tag = GRE
-		GRE = { has_country_flag = GRE_communist_civil }
-	}
-
-	# Their seems to be multiple attempts across our lines to breakthrough
-	option = {
-		name = greece.17.a
-		log = "[GetDateText]: [This.GetName]: greece.17.a executed"
-		start_civil_war = {
-			ideology = democratic
-			size = 0.5
-			capital = 140
-			states = {
-				140 974 139
-			}
-		}
-		clr_country_flag = GRE_communist_civil
-		custom_effect_tooltip = { localization_key = modifies_dynamic_modifier_tt MODIFIER = GRE_drift_modifiers }
-		add_to_variable = { GRE_drift_stability_factor = 0.05 tooltip = stability_factor_tt }
-		random_country_with_original_tag = {
-			original_tag_to_check = GRE
-			limit = {
-				NOT = { tag = GRE }
-			}
-			load_focus_tree = greece_focus
-			# buff the ai bc I have little faith in it against a determined player.
-			add_timed_idea = { idea = GRE_com_liberators days = 280 }
-		}
-	}
-}
-
 # Greece Offers us Piraeus
 country_event = {
 	id = greece.18

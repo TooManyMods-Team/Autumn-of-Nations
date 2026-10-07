@@ -5272,14 +5272,6 @@ capital = 652
 	set_variable = { SOV_econ_energy_use_multiplier = 0.10 }
 	set_variable = { SOV_econ_energy_gain_multiplier = -0.10 }
 
-	652 = {
-		set_variable = { SOV_city_level = 1 }
-		set_variable = { SOV_city_development = 0.05 }
-		set_variable = { SOV_city_army_speed = 0.05 }
-		add_dynamic_modifier = { modifier = SOV_moscow_levels }
-		MSC_elect_lujkov = yes
-		add_dynamic_modifier = { modifier = MSC_mayor_modifier }
-	}
 	658 = {
 		set_variable = { SUB_subject_org_development = -0.15 }
 		add_dynamic_modifier = { modifier = SUB_perm_organization }

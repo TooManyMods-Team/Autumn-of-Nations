@@ -31,68 +31,6 @@
 #		   3rd argument is optional = An URL preferably pointing to the WIKI. It's a future feature that is not currently working in
 #									  the current game version.
 
-LBA_RGC_BRIGADE = {
-	name = "Jamahiriyyah Guard Brigades"
-
-	for_countries = { LBA }
-
-	can_use = { is_ruled_by_a_gaddafi = yes }
-
-	division_types = { "Mech_Inf_Bat" "Arm_Inf_Bat" }
-
-	fallback_name = "%d. Liwa Haris al-Jamahiriya"
-
-	# Names with numbers (only one number per entry).
-	# It's okay to have gaps in numbering.
-	ordered = {
-		1 = { "Liwaa Haris al-Jamahiriya" }
-	}
-}
-
-LBA_RBAP_BRIGADE = {
-	name = "Reinforced Brigades of the Armed People"
-
-	for_countries = { LBA }
-
-	can_use = { is_ruled_by_a_gaddafi = yes }
-
-	division_types = { "Mech_Inf_Bat" "Arm_Inf_Bat" }
-
-	fallback_name = "%d. Liwa Muaziz Lilshaeb al-Musallah"
-
-	# Names with numbers (only one number per entry).
-	# It's okay to have gaps in numbering.
-	ordered = {
-		1 = { "Liwa Khamis" }
-	}
-}
-
-LBA_PEOPLES_MILITIA = {
-	name = "People's Militia Brigades"
-
-	for_countries = { LBA }
-
-	can_use = { is_ruled_by_a_gaddafi = yes }
-
-	division_types = { "Militia_Bat" "Mot_Militia_Bat" }
-
-	fallback_name = "%d. Liwa al-Milishia al-Shaebia"
-
-}
-
-LBA_PROTECTION_FORCES = {
-	name = "Protection Forces"
-
-	for_countries = { LBA }
-
-	can_use = { is_ruled_by_a_gaddafi = no }
-
-	division_types = { "Militia_Bat" "Mot_Militia_Bat" }
-
-	fallback_name = "Quat al-Himaya %d"
-
-}
-
 LBA_SPECIAL_FORCES = {
 	name = "Al-Saiqa Special Forces"
 

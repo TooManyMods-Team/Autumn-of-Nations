@@ -829,10 +829,7 @@ ideas = {
 			cost = 75
 			removal_cost = -1
 			available = { NOT = { has_country_flag = EU_joined_the_eurozone } }
-			visible = {
-				NOT = { CHI = { has_completed_focus = CHI_Renminbi_Internationalization } }
-				NOT = { CHI = { has_completed_focus = CHI_yuan_internationalisation } }
-			}
+			visible = {}
 			ai_will_do = {
 				base = 1
 				modifier = {
@@ -906,10 +903,7 @@ ideas = {
 			cost = 75
 			removal_cost = -1
 			available = { NOT = { has_country_flag = EU_joined_the_eurozone } }
-			visible = {
-				CHI = { has_completed_focus = CHI_Renminbi_Internationalization }
-				NOT = { CHI = { has_completed_focus = CHI_yuan_internationalisation } }
-			}
+			visible = {}
 			ai_will_do = {
 				base = 1
 				modifier = {
@@ -983,7 +977,7 @@ ideas = {
 			cost = 75
 			removal_cost = -1
 			available = { NOT = { has_country_flag = EU_joined_the_eurozone } }
-			visible = { CHI = { has_completed_focus = CHI_yuan_internationalisation } }
+			visible = {}
 			ai_will_do = {
 				base = 1
 				modifier = {

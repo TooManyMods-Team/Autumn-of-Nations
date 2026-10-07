@@ -4,46 +4,6 @@ shared_focus = {
 
 	x = 4
 	y = 9
-	offset = {
-		x = 50
-		y = 4
-		trigger = { has_focus_tree = Libya_focus }
-	}
-	offset = {
-		x = 37
-		y = 0
-		trigger = { has_focus_tree = nigeria_focus }
-	}
-	offset = {
-		x = 20
-		y = 0
-		trigger = { has_focus_tree = ethiopia_focus }
-	}
-	offset = {
-		x = 65
-		y = -7
-		trigger = { has_focus_tree = egypt_focus }
-	}
-	offset = {
-		x = 25
-		y = -2
-		trigger = { has_focus_tree = botswana_focus }
-	}
-	offset = {
-		x = 60
-		y = -8
-		trigger = { has_focus_tree = comoros_focus }
-	}
-	offset = {
-		x = 12
-		y = -8
-		trigger = { has_focus_tree = tibesti_focus }
-	}
-	offset = {
-		x = 30
-		y = 12
-		trigger = { has_focus_tree = algeria_focus }
-	}
 
 	cost = 1
 

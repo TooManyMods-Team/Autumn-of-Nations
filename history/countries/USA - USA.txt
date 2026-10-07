@@ -109,7 +109,6 @@ capital = 1182
 			nsb_transport_helicopter_1 = 1
 			nsb_transport_helicopter_2 = 1
 		}
-		USA_create_nsb_land_variants = yes
 		complete_special_project = sp:sp_tank_nera_armor
 		else = {
 			set_oob = "USA_2000_nonnsb"
@@ -152,7 +151,6 @@ capital = 1182
 				transport_helicopter_1 = 1
 				transport_helicopter_2 = 1
 			}
-			USA_create_non_nsb_land_variants = yes
 		}
 	}
 	set_naval_oob = "USA_2000_naval_mtg"
@@ -204,7 +202,6 @@ capital = 1182
 				internal_weapons_1 = 1
 			}
 			##BBA Designs ##
-			USA_create_bba_air_variants = yes
 			complete_special_project = sp:sp_stealth_technology
 			## End BBA Designs ##
 		else = {
@@ -253,7 +250,6 @@ capital = 1182
 				uses = 1
 				category = CAT_medium_aircraft
 			}
-			USA_create_non_bba_air_variants = yes
 		}
 	}
 
@@ -334,17 +330,6 @@ capital = 1182
 	if = { limit = { is_ai = yes }
 		add_ideas = USA_additional_pp_ai
 	}
-
-	# Congressional Configuration Decision Menu
-	set_variable = { USA_state_number = 50 }
-	set_variable = { var = senators_support value = 46 }
-	set_variable = { var = senators_total value = 100 }
-	set_variable = { var = representatives_support value = 218 }
-	set_variable = { var = representatives_total value = 435 }
-	set_variable = { var = quorum_low value = 39 }
-	set_variable = { var = quorum_medium value = 49 }
-	set_variable = { var = quorum_high value = 58 }
-	USA_recalc_congress_icon_frames = yes
 
 	####American Economic Variables Pre-Set###
 	###Regulatory Variable
@@ -857,8 +842,6 @@ capital = 1182
 			tech_landing_craft_3 = 1
 			tech_landing_craft_4 = 1
 		}
-
-		USA_create_naval_variants = yes
 
 		complete_special_project = sp:sp_naval_vessel_project
 		complete_special_project = sp:sp_medium_naval_nuclear_engines

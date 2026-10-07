@@ -10,20 +10,10 @@ ideas = {
 				set_variable = { bureau_law = 1 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_centralized_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea bureau_01 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_buru_cool_down
-						}
-					}
-					set_country_flag = PER_removed_bureau_01
-				}
 			}
 			cost = 200
 			removal_cost = -1
@@ -41,15 +31,6 @@ ideas = {
 						bureau_decrease_blocked = yes
 					}
 					bureau_decrease_blocked = no
-				}
-				if = { limit = { original_tag = DEN }
-					NOT = { has_idea = DEN_special_municipal_districts_idea }
-					NOT = { has_idea = DEN_direct_governance_idea }
-				}
-				if = { limit = { original_tag = FRA }
-					NOT = { has_idea = FRA_administrative_reforms_1 }
-					NOT = { has_idea = FRA_administrative_reforms_2 }
-					NOT = { has_idea = FRA_idea_central }
 				}
 			}
 			ai_will_do = {
@@ -83,20 +64,10 @@ ideas = {
 				set_variable = { bureau_law = 2 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_centralized_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea bureau_02 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_buru_cool_down
-						}
-					}
-					set_country_flag = PER_removed_bureau_02
-				}
 			}
 			cost = 80
 			removal_cost = -1
@@ -127,13 +98,6 @@ ideas = {
 						has_active_mission = cheap_loan_from_the_imf_mission
 					}
 					NOT = { has_active_mission = cheap_loan_from_the_imf_mission }
-				}
-				if = { limit = { original_tag = DEN }
-					NOT = { has_idea = DEN_direct_governance_idea }
-				}
-				if = { limit = { original_tag = FRA }
-					NOT = { has_idea = FRA_administrative_reforms_2 }
-					NOT = { has_idea = FRA_idea_central }
 				}
 			}
 			ai_will_do = {
@@ -167,20 +131,10 @@ ideas = {
 				set_variable = { bureau_law = 3 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_centralized_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea bureau_03 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_buru_cool_down
-						}
-					}
-					set_country_flag = PER_removed_bureau_03
-				}
 			}
 			default = yes
 			removal_cost = -1
@@ -217,9 +171,6 @@ ideas = {
 					}
 					NOT = { has_active_mission = cheap_loan_from_the_imf_mission }
 				}
-				if = { limit = { original_tag = DEN }
-					NOT = { has_idea = DEN_direct_governance_idea }
-				}
 			}
 			ai_will_do = {
 				base = 1
@@ -252,20 +203,10 @@ ideas = {
 				set_variable = { bureau_law = 4 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_centralized_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea bureau_04 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_buru_cool_down
-						}
-					}
-					set_country_flag = PER_removed_bureau_04
-				}
 			}
 			cost = 30
 			removal_cost = -1
@@ -302,20 +243,6 @@ ideas = {
 					}
 					NOT = { has_active_mission = cheap_loan_from_the_imf_mission }
 				}
-				if = {
-					limit = {
-						original_tag = SIN
-						has_idea = SIN_decentralize_the_government_idea
-					}
-					custom_trigger_tooltip = {
-						tooltip = SIN_decentralize_the_government_idea_trigger_tt
-						NOT = { has_idea = SIN_decentralize_the_government_idea }
-					}
-				}
-				if = {
-					limit = { original_tag = FRA }
-					NOT = { has_idea = FRA_idea_decentral }
-				}
 			}
 			ai_will_do = {
 				base = 1
@@ -348,27 +275,16 @@ ideas = {
 				set_variable = { bureau_law = 5 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_centralized_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea bureau_05 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_buru_cool_down
-						}
-					}
-					set_country_flag = PER_removed_bureau_05
-				}
 			}
 			cost = 10
 			removal_cost = -1
 			level = 5
 			available = {
 				budget_law_parliament_change_allowed = yes
-				GER_Grundgesetz_allows_budget_law_change = yes
 				if = {
 					limit = {
 						OR = {
@@ -392,20 +308,6 @@ ideas = {
 						has_active_mission = cheap_loan_from_the_imf_mission
 					}
 					NOT = { has_active_mission = cheap_loan_from_the_imf_mission }
-				}
-				if = {
-					limit = {
-						original_tag = SIN
-						has_idea = SIN_decentralize_the_government_idea
-					}
-					custom_trigger_tooltip = {
-						tooltip = SIN_decentralize_the_government_idea_trigger_tt
-						NOT = { has_idea = SIN_decentralize_the_government_idea }
-					}
-				}
-				if = {
-					limit = { original_tag = FRA }
-					NOT = { has_idea = FRA_idea_decentral }
 				}
 			}
 			ai_will_do = {
@@ -435,34 +337,15 @@ ideas = {
 				set_variable = { police_law = 1 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_police_change = yes
-				if = {
-					limit = { original_tag = BOT }
-					BOT_update_anti_poaching = yes
-				}
-				if = {
-					limit = { original_tag = ALG }
-					ALG_update_anti_poaching = yes
-				}
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea police_01 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_police_cool_down
-						}
-					}
-					set_country_flag = PER_removed_police_01
-				}
 			}
 			removal_cost = -1
 			level = 1
 			available = {
 				budget_law_parliament_change_allowed = yes
-				GER_Grundgesetz_allows_budget_law_change = yes
 				if = {
 					limit = {
 						OR = {
@@ -510,28 +393,10 @@ ideas = {
 				set_variable = { police_law = 2 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_police_change = yes
-				if = {
-					limit = { original_tag = BOT }
-					BOT_update_anti_poaching = yes
-				}
-				if = {
-					limit = { original_tag = ALG }
-					ALG_update_anti_poaching = yes
-				}
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea police_02 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_police_cool_down
-						}
-					}
-					set_country_flag = PER_removed_police_02
-				}
 			}
 			default = yes
 			removal_cost = -1
@@ -605,28 +470,10 @@ ideas = {
 				set_variable = { police_law = 3 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_police_change = yes
-				if = {
-					limit = { original_tag = BOT }
-					BOT_update_anti_poaching = yes
-				}
-				if = {
-					limit = { original_tag = ALG }
-					ALG_update_anti_poaching = yes
-				}
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea police_03 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_police_cool_down
-						}
-					}
-					set_country_flag = PER_removed_police_03
-				}
 			}
 			removal_cost = -1
 			level = 3
@@ -704,28 +551,10 @@ ideas = {
 				set_variable = { police_law = 4 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_police_change = yes
-				if = {
-					limit = { original_tag = BOT }
-					BOT_update_anti_poaching = yes
-				}
-				if = {
-					limit = { original_tag = ALG }
-					ALG_update_anti_poaching = yes
-				}
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea police_04 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_police_cool_down
-						}
-					}
-					set_country_flag = PER_removed_police_04
-				}
 			}
 			removal_cost = -1
 			level = 4
@@ -802,28 +631,10 @@ ideas = {
 				set_variable = { police_law = 5 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_police_change = yes
-				if = {
-					limit = { original_tag = BOT }
-					BOT_update_anti_poaching = yes
-				}
-				if = {
-					limit = { original_tag = ALG }
-					ALG_update_anti_poaching = yes
-				}
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea police_05 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_police_cool_down
-						}
-					}
-					set_country_flag = PER_removed_police_05
-				}
 			}
 			removal_cost = -1
 			level = 5
@@ -886,20 +697,10 @@ ideas = {
 				set_variable = { education_law = 1 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_education_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea edu_01 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_edu_cool_down
-						}
-					}
-					set_country_flag = PER_removed_edu_01
-				}
 			}
 			cost = 200
 			removal_cost = -1
@@ -917,16 +718,6 @@ ideas = {
 						edu_decrease_blocked = yes
 					}
 					edu_decrease_blocked = no
-				}
-				if = {
-					limit = {
-						original_tag = SIN
-						has_idea = SIN_centralized_education_idea
-					}
-					custom_trigger_tooltip = {
-						tooltip = SIN_centralized_education_idea_trigger_tt
-						NOT = { has_idea = SIN_centralized_education_idea }
-					}
 				}
 			}
 			ai_will_do = {
@@ -960,20 +751,10 @@ ideas = {
 				set_variable = { education_law = 2 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_education_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea edu_02 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_edu_cool_down
-						}
-					}
-					set_country_flag = PER_removed_edu_02
-				}
 			}
 			default = yes
 			cost = 80
@@ -1005,16 +786,6 @@ ideas = {
 						has_active_mission = cheap_loan_from_the_imf_mission
 					}
 					NOT = { has_active_mission = cheap_loan_from_the_imf_mission }
-				}
-				if = {
-					limit = {
-						original_tag = SIN
-						has_idea = SIN_centralized_education_idea
-					}
-					custom_trigger_tooltip = {
-						tooltip = SIN_centralized_education_idea_trigger_tt
-						NOT = { has_idea = SIN_centralized_education_idea }
-					}
 				}
 			}
 			ai_will_do = {
@@ -1055,20 +826,10 @@ ideas = {
 				set_variable = { education_law = 3 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_education_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea edu_03 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_edu_cool_down
-						}
-					}
-					set_country_flag = PER_removed_edu_03
-				}
 			}
 			removal_cost = -1
 			level = 3
@@ -1143,20 +904,10 @@ ideas = {
 				set_variable = { education_law = 4 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_education_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea edu_04 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_edu_cool_down
-						}
-					}
-					set_country_flag = PER_removed_edu_04
-				}
 			}
 			cost = 30
 			removal_cost = -1
@@ -1230,20 +981,10 @@ ideas = {
 				set_variable = { education_law = 5 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_education_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea edu_05 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_edu_cool_down
-						}
-					}
-					set_country_flag = PER_removed_edu_05
-				}
 			}
 			cost = 10
 			removal_cost = -1
@@ -1301,20 +1042,10 @@ ideas = {
 				set_variable = { health_law = 1 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_health_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea health_01 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_health_cool_down
-						}
-					}
-					set_country_flag = PER_removed_health_01
-				}
 			}
 			cost = 200
 			removal_cost = -1
@@ -1370,20 +1101,10 @@ ideas = {
 				set_variable = { health_law = 2 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_health_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea health_02 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_health_cool_down
-						}
-					}
-					set_country_flag = PER_removed_health_02
-				}
 			}
 			cost = 80
 			default = yes
@@ -1459,20 +1180,10 @@ ideas = {
 				set_variable = { health_law = 3 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_health_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea health_03 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_health_cool_down
-						}
-					}
-					set_country_flag = PER_removed_health_03
-				}
 			}
 			removal_cost = -1
 			level = 3
@@ -1548,20 +1259,10 @@ ideas = {
 				set_variable = { health_law = 4 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_health_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea health_04 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_health_cool_down
-						}
-					}
-					set_country_flag = PER_removed_health_04
-				}
 			}
 			cost = 40
 			removal_cost = -1
@@ -1639,20 +1340,10 @@ ideas = {
 				set_variable = { health_law = 5 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_health_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea health_05 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_health_cool_down
-						}
-					}
-					set_country_flag = PER_removed_health_05
-				}
 			}
 			cost = 30
 			removal_cost = -1
@@ -1731,20 +1422,10 @@ ideas = {
 				set_variable = { health_law = 6 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_health_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea health_06 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_health_cool_down
-						}
-					}
-					set_country_flag = PER_removed_health_06
-				}
 			}
 			cost = 10
 			removal_cost = -1
@@ -1811,20 +1492,10 @@ ideas = {
 				set_variable = { social_law = 1 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_social_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea social_01 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_social_cool_down
-						}
-					}
-					set_country_flag = PER_removed_social_01
-				}
 			}
 			cost = 200
 			removal_cost = -1
@@ -1843,15 +1514,6 @@ ideas = {
 						social_decrease_blocked = yes
 					}
 					social_decrease_blocked = no
-				}
-				if = { limit = { original_tag = DEN }
-					if = {
-						limit = { has_idea = DEN_intensify_the_flexicurity_idea }
-						custom_trigger_tooltip = {
-							tooltip = DEN_intensify_the_flexicurity_idea_trigger_tt
-							NOT = { has_idea = DEN_intensify_the_flexicurity_idea }
-						}
-					}
 				}
 			}
 			cancel_if_invalid = no
@@ -1882,20 +1544,10 @@ ideas = {
 				set_variable = { social_law = 2 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_social_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea social_02 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_social_cool_down
-						}
-					}
-					set_country_flag = PER_removed_social_02
-				}
 			}
 			default = yes
 			cost = 80
@@ -1963,20 +1615,10 @@ ideas = {
 				set_variable = { social_law = 3 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_social_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea social_03 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_social_cool_down
-						}
-					}
-					set_country_flag = PER_removed_social_03
-				}
 			}
 			removal_cost = -1
 			level = 3
@@ -2048,20 +1690,10 @@ ideas = {
 				set_variable = { social_law = 4 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_social_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea social_04 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_social_cool_down
-						}
-					}
-					set_country_flag = PER_removed_social_04
-				}
 			}
 			cost = 40
 			removal_cost = -1
@@ -2135,20 +1767,10 @@ ideas = {
 				set_variable = { social_law = 5 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_social_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea social_05 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_social_cool_down
-						}
-					}
-					set_country_flag = PER_removed_social_05
-				}
 			}
 			cost = 30
 			removal_cost = -1
@@ -2221,20 +1843,10 @@ ideas = {
 				set_variable = { social_law = 6 }
 				refresh_expected_spending_frames = yes
 				ingame_update_setup = yes
-				PER_social_change = yes
 				update_protest_dirty_var = yes
 			}
 			on_remove = {
 				log = "[GetDateText]: [Root.GetName]: Idea social_06 removed"
-				if = {
-					limit = {
-						original_tag = PER
-						NOT = {
-							has_country_flag = PER_social_cool_down
-						}
-					}
-					set_country_flag = PER_removed_social_06
-				}
 			}
 			cost = 10
 			removal_cost = -1

@@ -269,10 +269,6 @@ capital = 1230
 		# Corruption System
 	set_variable = { PHI_corruption_strength = 90 }
 
-	# Moro and communist insurgencies
-	PHI_update_the_effects_of_islamic_strength = yes
-	PHI_update_the_effects_of_npa_strength = yes
-
 	add_opinion_modifier = { target = SIN modifier = asean_relations }
 	reverse_add_opinion_modifier = { target = SIN modifier = asean_relations }
 	add_opinion_modifier = { target = SIA modifier = asean_relations }

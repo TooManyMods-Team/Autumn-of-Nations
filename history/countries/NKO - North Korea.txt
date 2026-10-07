@@ -977,10 +977,6 @@ capital = 602
 
 	startup_politics = yes
 
-	### Banned Parties & Balance
-	NKO_initialize_party_bans = yes
-	add_political_power = 300
-
 	create_country_leader = {
 		name = "Kim Jong-il"
 		picture = "Kim_Jong_il.dds"

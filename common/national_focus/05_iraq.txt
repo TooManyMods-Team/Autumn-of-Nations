@@ -5053,7 +5053,6 @@ focus_tree = {
 							nationalist_Nat_Fascism
 						}
 					}
-					load_focus_tree = { tree = egypt_focus keep_completed = yes }
 				}
 				213 = { transfer_state_to = EBP }
 				214 = { transfer_state_to = EBP }

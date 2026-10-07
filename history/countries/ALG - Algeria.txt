@@ -266,10 +266,6 @@ set_research_slots = 4
 	set_variable = { chance_to_not_kill_poachers = 40 }
 	set_variable = { no_of_poachers_to_kill = 10 }
 
-	# Deep State and Cabinet
-	set_variable = { deep_state_power = 5 }
-	ALG_setup_cabinet = yes
-
 	#The State Modifiers
 	add_dynamic_modifier = { modifier = ALG_the_State }
 	set_variable = { ALG_offices_contruction_speed = 0.01 }

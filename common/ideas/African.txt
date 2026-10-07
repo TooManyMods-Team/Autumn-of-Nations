@@ -14,12 +14,6 @@ ideas = {
 				log = "[GetDateText]: [Root.GetName]: remove idea OAU_member"
 				if = { limit = { is_in_array = { global.OAU_member = THIS } } remove_from_array = { global.OAU_member = THIS } }
 			}
-			allowed_civil_war = {
-				no_jihadist_government = yes
-			}
-			cancel = {
-				jihadist_government = yes
-			}
 
 			modifier = {
 				stability_factor = 0.05
@@ -40,9 +34,6 @@ ideas = {
 				if = { limit = { is_in_array = { global.AU_member = THIS } } remove_from_array = { global.AU_member = THIS } }
 				if = { limit = { has_dynamic_modifier = { modifier = african_union_reforms_modifier } } remove_dynamic_modifier = { modifier = african_union_reforms_modifier } }
 				african_union_remove_summit_buffs = yes
-			}
-			allowed_civil_war = {
-				no_jihadist_government = yes
 			}
 			cancel = {
 				OR = {

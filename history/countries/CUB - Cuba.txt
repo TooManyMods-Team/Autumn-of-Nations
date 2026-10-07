@@ -525,9 +525,6 @@ capital = 854
 
 	startup_politics = yes
 
-	### Banned Parties & Balance
-	CUB_initialize_party_bans = yes
-
 	create_country_leader = {
 		name = "Fidel Castro"
 		picture = "fidel_castro.dds"

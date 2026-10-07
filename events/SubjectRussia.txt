@@ -2214,7 +2214,6 @@ country_event = {
 		name = subject_rus.110.f
 		log = "[GetDateText]: [This.GetName]: subject_rus.110.f executed"
 		ai_chance = { base = 20 }
-		652 = { MSC_elect_lujkov = yes }
 	}
 
 	option = {

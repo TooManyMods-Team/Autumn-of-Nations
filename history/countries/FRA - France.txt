@@ -2304,8 +2304,6 @@ capital = 56
 
 	startup_politics = yes
 
-	FRA_update_party_programmes = yes
-
 	create_country_leader = {
 		name = "Jacques Chirac"
 		picture = "jacques_chirac.dds"

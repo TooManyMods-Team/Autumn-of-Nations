@@ -892,12 +892,6 @@ capital = 763
 	set_variable = { landowners_opinion = 60 }
 	set_variable = { small_medium_business_owners_opinion = 60 }
 
-	### Quebec
-	set_variable = { french_happiness_var = 46 }
-	clamp_variable = { var = french_happiness_var min = 0 max = 100 }
-	CAN_update_french_happiness = yes
-
-
 	add_opinion_modifier = { target = AST modifier = english_speaking }
 	reverse_add_opinion_modifier = { target = AST modifier = english_speaking }
 	add_opinion_modifier = { target = NZL modifier = english_speaking }

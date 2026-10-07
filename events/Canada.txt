@@ -140,47 +140,12 @@ country_event = {
 		name = canada.6.a
 		log = "[GetDateText]: [This.GetName]: canada.6.a executed"
 		ai_chance = { base = 100 }
-		hidden_effect = {
-			country_event = canada.8
-			random_list = {
-					25 = {
-						add_to_variable = { french_happiness_var = 2 }
-					}
-					25 = {
-						add_to_variable = { french_happiness_var = 4 }
-					}
-					25 = {
-						add_to_variable = { french_happiness_var = 6 }
-					}
-					25 = {
-						add_to_variable = { french_happiness_var = 8 }
-					}
-			}
-			CAN_update_french_happiness = yes
-		}
 	}
 
 	option = { #Disallow the protest
 		name = canada.6.b
 		log = "[GetDateText]: [This.GetName]: canada.6.b executed"
 		ai_chance = { base = 1 }
-		hidden_effect = {
-			random_list = {
-					25 = {
-						add_to_variable = { french_happiness_var = -2 }
-					}
-					25 = {
-						add_to_variable = { french_happiness_var = -4 }
-					}
-					25 = {
-						add_to_variable = { french_happiness_var = -6 }
-					}
-					25 = {
-						add_to_variable = { french_happiness_var = -8 }
-					}
-			}
-		CAN_update_french_happiness = yes
-		}
 	}
 }
 
@@ -209,23 +174,6 @@ country_event = {
 			}
 		}
 		country_event = canada.8
-		hidden_effect = {
-			random_list = {
-					25 = {
-						add_to_variable = { french_happiness_var = 2 }
-					}
-					25 = {
-						add_to_variable = { french_happiness_var = 4 }
-					}
-					25 = {
-						add_to_variable = { french_happiness_var = 6 }
-					}
-					25 = {
-						add_to_variable = { french_happiness_var = 8 }
-					}
-			}
-			CAN_update_french_happiness = yes
-		}
 	}
 
 	option = { #Open constitutional talks
@@ -303,8 +251,6 @@ country_event = {
 					end_civil_wars = yes
 				}
 			}
-			set_variable = { french_happiness_var = 90 }
-			CAN_update_french_happiness = yes
 		}
 	}
 
@@ -326,24 +272,6 @@ country_event = {
 				}
 			}
 			country_event = { id = canada.7 days = 7 }
-		}
-		hidden_effect = {
-			set_country_flag = CAN_rejected_quebec_proposal_flag
-			random_list = {
-				25 = {
-					add_to_variable = { french_happiness_var = -2 }
-				}
-				25 = {
-					add_to_variable = { french_happiness_var = -4 }
-				}
-				25 = {
-					add_to_variable = { french_happiness_var = -6 }
-				}
-				25 = {
-					add_to_variable = { french_happiness_var = -8 }
-				}
-			}
-			CAN_update_french_happiness = yes
 		}
 	}
 }
@@ -1217,15 +1145,11 @@ country_event = { ###Quebecois Nation Motion
 		name = canada_md_politics.9.a
 		log = "[GetDateText]: [This.GetName]: canada_md_politics.9.a executed"
 		add_war_support = 0.025
-		add_to_variable = { french_happiness_var = -2 }
-		CAN_update_french_happiness = yes
 	}
 	option = {
 		name = canada_md_politics.9.b
 		log = "[GetDateText]: [This.GetName]: canada_md_politics.9.b executed"
 		add_stability = 0.025
-		add_to_variable = { french_happiness_var = 2 }
-		CAN_update_french_happiness = yes
 	}
 }
 
@@ -1892,24 +1816,6 @@ country_event = {
 	option = { #We should do it alone
 		name = keystonepipeline_can.0.b
 		log = "[GetDateText]: [This.GetName]: keystonepipeline_can.0.b executed"
-		hidden_effect = {
-			country_event = { id = keystonepipeline_can.1 days = 14 }
-			random_list = {
-					5 = {
-						add_to_variable = { french_happiness_var = 0 }
-					}
-					55 = {
-						add_to_variable = { french_happiness_var = -1 }
-					}
-					35 = {
-						add_to_variable = { french_happiness_var = -2 }
-					}
-					5 = {
-						add_to_variable = { french_happiness_var = -3 }
-					}
-				}
-			CAN_update_french_happiness = yes
-		}
 		custom_effect_tooltip = keystonepipeline_can_1_tt
 		custom_effect_tooltip = CAN_keystone_pipeline_alone_happiness_tt
 	}
@@ -1917,23 +1823,6 @@ country_event = {
 	option = { #Ask america to join planning efforts
 		name = keystonepipeline_can.0.c
 		log = "[GetDateText]: [This.GetName]: keystonepipeline_can.0.c executed"
-		hidden_effect = {
-			random_list = {
-					5 = {
-						add_to_variable = { french_happiness_var = 0 }
-					}
-					55 = {
-						add_to_variable = { french_happiness_var = -4 }
-					}
-					35 = {
-						add_to_variable = { french_happiness_var = -6 }
-					}
-					5 = {
-						add_to_variable = { french_happiness_var = -8 }
-					}
-				}
-			CAN_update_french_happiness = yes
-		}
 		USA = {
 			country_event = { id = keystonepipeline_usa.0 days = 1 }
 		}
@@ -1960,30 +1849,6 @@ country_event = {
 		name = keystonepipeline_can.1.a
 		log = "[GetDateText]: [This.GetName]: keystonepipeline_can.1.a executed"
 		hidden_effect = {
-			random_list = {
-					5 = {
-						add_to_variable = { french_happiness_var = -2 }
-					}
-					15 = {
-						add_to_variable = { french_happiness_var = -3 }
-					}
-					25 = {
-						add_to_variable = { french_happiness_var = -4 }
-					}
-					30 = {
-						add_to_variable = { french_happiness_var = -5 }
-					}
-					15 = {
-						add_to_variable = { french_happiness_var = -6 }
-					}
-					5 = {
-						add_to_variable = { french_happiness_var = -7 }
-					}
-					5 = {
-						add_to_variable = { french_happiness_var = -8 }
-					}
-				}
-			CAN_update_french_happiness = yes
 			country_event = { id = keystonepipeline_can.4 days = 730 }
 		}
 		set_temp_variable = { treasury_change = -9 }
@@ -1996,23 +1861,6 @@ country_event = {
 	option = { #We should instead use the money elsewhere
 		name = keystonepipeline_can.1.b
 		log = "[GetDateText]: [This.GetName]: keystonepipeline_can.1.b executed"
-		hidden_effect = {
-			random_list = {
-					5 = {
-						add_to_variable = { french_happiness_var = 2 }
-					}
-					55 = {
-						add_to_variable = { french_happiness_var = 5 }
-					}
-					35 = {
-						add_to_variable = { french_happiness_var = 6 }
-					}
-					5 = {
-						add_to_variable = { french_happiness_var = 10 }
-					}
-				}
-			CAN_update_french_happiness = yes
-		}
 		add_stability = 0.07
 		custom_effect_tooltip = CAN_keystone_pipeline_use_money_elsewhere_happiness_tt
 	}
@@ -2037,15 +1885,6 @@ country_event = {
 		name = keystonepipeline_can.1.a
 		log = "[GetDateText]: [This.GetName]: keystonepipeline_can.2.a executed"
 		hidden_effect = {
-			random_list = {
-					50 = {
-						add_to_variable = { french_happiness_var = 0 }
-					}
-					50 = {
-						add_to_variable = { french_happiness_var = -1 }
-					}
-				}
-			CAN_update_french_happiness = yes
 			country_event = { id = keystonepipeline_can.4 days = 730 }
 		}
 		set_temp_variable = { treasury_change = -2 }
@@ -2057,23 +1896,6 @@ country_event = {
 	option = { #We should instead use the money elsewhere
 		name = keystonepipeline_can.1.b
 		log = "[GetDateText]: [This.GetName]: keystonepipeline_can.2.b executed"
-		hidden_effect = {
-			random_list = {
-					5 = {
-						add_to_variable = { french_happiness_var = 2 }
-					}
-					55 = {
-						add_to_variable = { french_happiness_var = 5 }
-					}
-					35 = {
-						add_to_variable = { french_happiness_var = 6 }
-					}
-					5 = {
-						add_to_variable = { french_happiness_var = 10 }
-					}
-				}
-			CAN_update_french_happiness = yes
-		}
 		add_stability = 0.07
 		custom_effect_tooltip = CAN_keystone_pipeline_use_money_elsewhere_happiness_tt
 	}
@@ -2098,15 +1920,6 @@ country_event = {
 		name = keystonepipeline_can.1.a
 		log = "[GetDateText]: [This.GetName]: keystonepipeline_can.3.a executed"
 		hidden_effect = {
-			random_list = {
-					50 = {
-						add_to_variable = { french_happiness_var = 0 }
-					}
-					50 = {
-						add_to_variable = { french_happiness_var = -2 }
-					}
-				}
-			CAN_update_french_happiness = yes
 			country_event = { id = keystonepipeline_can.4 days = 730 }
 		}
 		custom_effect_tooltip = start_building_pipeline_tt
@@ -2118,23 +1931,6 @@ country_event = {
 	option = { #We should instead use the money elsewhere
 		name = keystonepipeline_can.1.b
 		log = "[GetDateText]: [This.GetName]: keystonepipeline_can.1.b executed"
-		hidden_effect = {
-			random_list = {
-					5 = {
-						add_to_variable = { french_happiness_var = 2 }
-					}
-					55 = {
-						add_to_variable = { french_happiness_var = 5 }
-					}
-					35 = {
-						add_to_variable = { french_happiness_var = 6 }
-					}
-					5 = {
-						add_to_variable = { french_happiness_var = 10 }
-					}
-				}
-			CAN_update_french_happiness = yes
-		}
 		add_stability = 0.07
 		custom_effect_tooltip = CAN_keystone_pipeline_use_money_elsewhere_happiness_tt
 	}

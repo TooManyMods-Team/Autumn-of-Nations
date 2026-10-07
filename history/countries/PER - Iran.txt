@@ -1088,7 +1088,6 @@ capital = 405
 			anti_zionist
 		}
 	}
-	PER_initialize_party_bans = yes
 
 	recruit_character = PER_sajjad_kouchaki
 	recruit_character = PER_hamzeh_ali_kaviani

@@ -416,7 +416,7 @@ set_leader_LBA = {
 				}
 			}
 		}
-		if = { limit = { check_variable = { b = 1 } } libya_find_next_gaddafi_heir = yes }
+		if = { limit = { check_variable = { b = 1 } } }
 	}
 	else_if = { limit = { check_variable = { ruling_party = 10 } }
 		if = { limit = { check_variable = { Kingdom_leader = 0 } }

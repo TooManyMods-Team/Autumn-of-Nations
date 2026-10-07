@@ -8136,12 +8136,6 @@ focus_tree = {
 				limit = { NOT = { has_country_flag = SAU_shura_open } }
 				set_country_flag = SAU_shura_open
 			}
-			hidden_effect = {
-				add_to_variable = { SAU_shura_ulema = 20 }
-				add_to_variable = { SAU_shura_notables = 20 }
-				add_to_variable = { SAU_shura_technocrats = 20 }
-				SAU_shura_set_tier = yes
-			}
 			country_event = SAU_events.131
 		}
 

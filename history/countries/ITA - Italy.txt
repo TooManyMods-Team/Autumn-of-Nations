@@ -1855,7 +1855,6 @@ capital = 81
 	add_to_array = { gov_coalition_array = 4 }
 	add_to_array = { gov_coalition_array = 17 }
 	startup_politics = yes
-	reforme_expectance_government_change_update = yes
 
 	create_country_leader = {
 		name = "Massimo D'Alema"
@@ -1952,10 +1951,6 @@ capital = 81
 	add_opinion_modifier = { target = TAL modifier = Taliban_Are_Terrorists }
 	add_opinion_modifier = { target = TAL modifier = Taliban_Are_Terrorists_Trade }
 	reverse_add_opinion_modifier = { target = SOV modifier = RUS_OIL }
-
-	resize_array = { array = abandon_coalition_threshold size = 24 }
-	calculate_abandon_coalition_threshold = yes
-	reform_expectance_from_situation = yes
 
 	set_variable = { undercover_agents_campania = 0 }
 	set_variable = { undercover_agents_calabria = 0 }

@@ -75,20 +75,6 @@ capital = 547
 		no_currency_backing
 	}
 
-	# Dynamic Modifiers
-	add_dynamic_modifier = { modifier = CHI_economy_modifier }
-	set_variable = { CHI_economy_civ_facs_worker_requirement_modifier = 0.35 }
-	set_variable = { CHI_economy_production_speed_buildings_factor = 0.15 }
-	set_variable = { CHI_economy_civilian_factories_productivity = -0.15 }
-	set_variable = { CHI_economy_productivity_growth_modifier = -0.01 }
-	set_variable = { CHI_economy_consumer_goods_factor = -0.05 }
-	set_variable = { CHI_demographic_policy_stage = 1 }
-	set_variable = { CHI_demographic_stage_applied = 0 }
-	CHI_apply_demographic_policy = yes
-	set_variable = { CHI_local_debt_pressure = 30 }
-	set_variable = { CHI_local_debt_tolerance = 260 }
-	CHI_evaluate_local_debt = yes
-
 	591 = { set_state_flag = raj_chi_border_sector }
 	set_country_flag = raj_chi_border_preparation_ready
 
@@ -2977,8 +2963,6 @@ capital = 547
 	set_country_flag = recognised_opponent_STL
 	set_country_flag = recognised_opponent_TUL
 	set_country_flag = recognised_opponent_NAU
-	### Banned Parties & Balance
-	CHI_initialize_party_bans = yes
 
 	# Opinion Modifiers
 	add_opinion_modifier = { target = JAP modifier = maritime_border_dispute }

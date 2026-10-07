@@ -267,21 +267,6 @@ CHI_railway_improvement = {
 	}
 }
 
-CHI_industrial_investment_category = {
-	allowed = { original_tag = CHI }
-
-	icon = GFX_decision_category_ITA_reggianes_exports
-	priority = 88
-
-	visible = {
-		OR = {
-			has_completed_focus = CHI_gobi_solar_offshore_wind
-			has_completed_focus = CHI_caojing_seven_chem_bases
-			has_completed_focus = CHI_big_fund_phase_1
-		}
-	}
-}
-
 CHI_local_debt_category = {
 	allowed = { original_tag = CHI }
 	visible = { NOT = { has_country_flag = CHI_local_debt_resolved } }

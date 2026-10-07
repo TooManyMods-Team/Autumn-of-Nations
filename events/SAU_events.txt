@@ -5221,12 +5221,6 @@ country_event = {
 		add_to_variable = { SAU_pp_factor = 0.06 tooltip = political_power_factor_tt }
 		add_political_power = 75
 		custom_effect_tooltip = SAU_shura_reseat_technocrats_tt
-		hidden_effect = {
-			add_to_variable = { SAU_shura_technocrats = 20 }
-			subtract_from_variable = { SAU_shura_ulema = 10 }
-			subtract_from_variable = { SAU_shura_notables = 10 }
-			SAU_shura_set_tier = yes
-		}
 	}
 
 	option = {
@@ -5239,12 +5233,6 @@ country_event = {
 		set_temp_variable = { temp_outlook_increase = 0.03 }
 		change_relative_party_popularity = yes
 		custom_effect_tooltip = SAU_shura_reseat_notables_tt
-		hidden_effect = {
-			add_to_variable = { SAU_shura_notables = 20 }
-			subtract_from_variable = { SAU_shura_ulema = 5 }
-			subtract_from_variable = { SAU_shura_technocrats = 15 }
-			SAU_shura_set_tier = yes
-		}
 	}
 }
 
@@ -8211,11 +8199,6 @@ country_event = {
 		log = "[GetDateText]: [This.GetName]: SAU_events.209.a executed"
 		custom_effect_tooltip = SAU_women_shura_seated_tt
 		add_power_balance_value = { id = SAU_modernisation_balance_of_power_category value = 0.10 }
-		hidden_effect = {
-			add_to_variable = { SAU_shura_technocrats = 20 }
-			add_to_variable = { SAU_shura_notables = 10 }
-			SAU_shura_set_tier = yes
-		}
 		custom_effect_tooltip = { localization_key = modifies_dynamic_modifier_tt MODIFIER = SAU_Monarchy_house_of_al_saud }
 		add_to_variable = { SAU_migration_rate_value_factor = 0.06 tooltip = migration_rate_value_factor_tt }
 		add_to_variable = { SAU_productivity_growth = 0.05 tooltip = productivity_growth_modifier_tt }
@@ -8228,10 +8211,6 @@ country_event = {
 		name = SAU_events.209.b
 		log = "[GetDateText]: [This.GetName]: SAU_events.209.b executed"
 		add_power_balance_value = { id = SAU_modernisation_balance_of_power_category value = -0.10 }
-		hidden_effect = {
-			add_to_variable = { SAU_shura_ulema = 15 }
-			SAU_shura_set_tier = yes
-		}
 		custom_effect_tooltip = { localization_key = modifies_dynamic_modifier_tt MODIFIER = SAU_Monarchy_house_of_al_saud }
 		add_to_variable = { SAU_stability_factor = 0.05 tooltip = stability_factor_tt }
 		add_to_variable = { SAU_drift_defence_factor = 0.06 tooltip = drift_defence_factor_tt }
@@ -8491,12 +8470,6 @@ country_event = {
 		name = SAU_events.220.b
 		log = "[GetDateText]: [This.GetName]: SAU_events.220.b executed"
 		clr_country_flag = SAU_shura_charter_offered
-		hidden_effect = {
-			set_variable = { SAU_shura_ulema = 40 }
-			set_variable = { SAU_shura_technocrats = 40 }
-			set_variable = { SAU_shura_notables = 40 }
-			SAU_shura_set_tier = yes
-		}
 		custom_effect_tooltip = SAU_shura_rebalanced_tt
 		add_political_power = 120
 		ai_chance = { factor = 3 }
@@ -8525,12 +8498,6 @@ country_event = {
 		name = SAU_events.221.b
 		log = "[GetDateText]: [This.GetName]: SAU_events.221.b executed"
 		clr_country_flag = SAU_shura_charter_offered
-		hidden_effect = {
-			set_variable = { SAU_shura_ulema = 40 }
-			set_variable = { SAU_shura_technocrats = 40 }
-			set_variable = { SAU_shura_notables = 40 }
-			SAU_shura_set_tier = yes
-		}
 		custom_effect_tooltip = SAU_shura_rebalanced_tt
 		add_political_power = 120
 		ai_chance = { factor = 3 }
@@ -8559,12 +8526,6 @@ country_event = {
 		name = SAU_events.222.b
 		log = "[GetDateText]: [This.GetName]: SAU_events.222.b executed"
 		clr_country_flag = SAU_shura_charter_offered
-		hidden_effect = {
-			set_variable = { SAU_shura_ulema = 40 }
-			set_variable = { SAU_shura_technocrats = 40 }
-			set_variable = { SAU_shura_notables = 40 }
-			SAU_shura_set_tier = yes
-		}
 		custom_effect_tooltip = SAU_shura_rebalanced_tt
 		add_political_power = 120
 		ai_chance = { factor = 3 }

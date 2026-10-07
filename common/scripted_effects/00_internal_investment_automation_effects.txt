@@ -233,19 +233,6 @@ internal_investment_apply_expand_fortifications = {
 	}
 }
 
-internal_investment_apply_conservation = {
-	set_temp_variable = { ii_cost = 0.002 }
-	set_temp_variable = { pp_cost_temp = 75 }
-	internal_investment_prepare_payment = yes
-	if = {
-		limit = { ROOT = { check_variable = { automation_internal_investment_can_pay = 1 } } }
-		set_state_flag = { flag = improve_local_conservation_efforts value = 1 days = 180 }
-		calculate_internal_investments_costs = yes
-		hidden_effect = { ROOT = { BRA_calculate_amazon_system = yes } }
-		internal_investment_mark_started = yes
-	}
-}
-
 update_automated_internal_investment_state_queue = {
 	if = {
 		limit = { has_automated_internal_investment_request = yes }

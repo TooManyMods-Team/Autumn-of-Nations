@@ -462,20 +462,6 @@ calculate_reserve_roi_bonus = {
 	add_to_variable = { inflation_cost_combined_var = tmp_inflation_buffer }
 }
 
-adopt_chinese_yuan_reserve = {
-	if = {
-		limit = { CHI = { has_completed_focus = CHI_yuan_internationalisation } }
-		add_ideas = chinese_yuan_3
-	}
-	else_if = {
-		limit = { CHI = { has_completed_focus = CHI_Renminbi_Internationalization } }
-		add_ideas = chinese_yuan_2
-	}
-	else = {
-		add_ideas = chinese_yuan
-	}
-}
-
 # ── Reserve currency projections (for the law tooltips) ───────────────────────
 
 # reserve_roi_bonus only covers the currency a country already holds, so the law
@@ -553,14 +539,6 @@ calculate_reserve_projections = {
 	if = { limit = { check_variable = { global.cny_issuer > 0 } }
 		var:global.cny_issuer = { set_temp_variable = { tmp_strength = currency_strength } }
 		reserve_roi_from_strength = yes
-	}
-	if = { limit = { CHI = { has_completed_focus = CHI_yuan_internationalisation } }
-		set_temp_variable = { tmp_static_roi = 0.02 }
-		set_temp_variable = { tmp_static_trade = 0.25 }
-	}
-	else_if = { limit = { CHI = { has_completed_focus = CHI_Renminbi_Internationalization } }
-		set_temp_variable = { tmp_static_roi = 0.015 }
-		set_temp_variable = { tmp_static_trade = 0.20 }
 	}
 	else = {
 		set_temp_variable = { tmp_static_trade = 0.10 }

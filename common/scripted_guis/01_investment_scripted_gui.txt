@@ -814,15 +814,6 @@ scripted_gui = {
 				}
 			}
 
-			improve_local_conservation_efforts_click = {
-				custom_effect_tooltip = improve_local_conservation_efforts_click_tt
-				set_state_flag = { flag = improve_local_conservation_efforts value = 1 days = 180 }
-				set_temp_variable = { ii_cost = 0.002 }
-				set_temp_variable = { pp_cost_temp = 75 }
-				calculate_internal_investments_costs = yes
-				hidden_effect = { ROOT = { BRA_calculate_amazon_system = yes } }
-			}
-
 			encourage_investments_in_state_right_click = {
 				if = { limit = { has_state_flag = auto_repeat_internal_encourage_investments_@ROOT } clr_state_flag = auto_repeat_internal_encourage_investments_@ROOT }
 				else = { set_state_flag = auto_repeat_internal_encourage_investments_@ROOT }
